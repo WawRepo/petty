@@ -14,8 +14,8 @@
     "@petty/crypto": "workspace:*",
     "@petty/ledger": "workspace:*",
     "@petty/protocol": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "fflate": "0.8.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
