@@ -10,7 +10,7 @@
   "engines": {
     "node": ">=26"
   },
-  "packageManager": "pnpm@11.28.8",
+  "packageManager": "pnpm@11.29.1",
   "scripts": {
     "dev": "pnpm --filter @petty/api --filter @petty/web --parallel run dev",
     "build": "pnpm -r run build",

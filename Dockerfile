@@ -15,8 +15,8 @@
 # PETTY-418: the registry's file is checked against PNPM_SHA512 before anything installs it, so a file
 # that changed under the same version stops the build. Bump the version AND the hash together:
 #   curl -fsSL https://registry.npmjs.org/pnpm/-/pnpm-<version>.tgz | sha512sum
-ARG PNPM_VERSION=11.28.8
-ARG PNPM_SHA512=f6988a32046b9a3f78d7d7ee0747926bbe905ff9dff73bf19abb87bd7d1906a2ac90d93f73be32b5f9e14c2899569bcb0c9c5ec8a19e083f5d71bbab6dd9e0b8
+ARG PNPM_VERSION=11.29.1
+ARG PNPM_SHA512=c13adfdbf6ba9addb9714ca4dc9538819d49c16ed3f142ff1d509c259df825378f6884aa6c673b0c67ded5d08e7ca5e052393a4d638f72ef3981472989836c73
 # Fetched and checked once, on the builder's CPU. The stages below install pnpm from this file only.
 FROM --platform=$BUILDPLATFORM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS pnpm
 ARG PNPM_VERSION
