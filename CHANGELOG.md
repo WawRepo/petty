@@ -8,6 +8,14 @@ number, also when it adds features, and a new minor or major is started by hand 
 
 ## [Unreleased]
 
+### Security
+- The server image runs Node.js 26.15.1. Node.js 26.15.0 was a security release, and 26.15.1 fixes a
+  critical flaw in JSON.parse. The image ran 26.13.1 (PETTY-554).
+- The image's pnpm is 11.29.1, whose own copy of tar (its archive reader) is 8.0.2: tar 7.5.22 had
+  19 high-severity flaws. Alpine's OpenSSL and BusyBox fixes come with the rebuild.
+- Updated dependencies that had known flaws: cross-spawn 7.1.2 (command-line and MCP add-on, only on
+  Windows), minimatch 11.0.12 (server), ws 8.23.1 (web app, through the sign-in library).
+
 ## [1.5.64] — 2026-11-26
 
 ### Changed
