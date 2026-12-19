@@ -32,9 +32,9 @@
     "@petty/api": "workspace:*",
     "@petty/crypto": "workspace:*",
     "@petty/protocol": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "esbuild": "0.28.2",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "tsx": "^4.23.15"
   }
 }
