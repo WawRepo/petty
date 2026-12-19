@@ -8,6 +8,8 @@ number, also when it adds features, and a new minor or major is started by hand 
 
 ## [Unreleased]
 
+## [1.5.65] — 2026-12-19
+
 ### Security
 - The server image runs Node.js 26.15.1. Node.js 26.15.0 was a security release, and 26.15.1 fixes a
   critical flaw in JSON.parse. The image ran 26.13.1 (PETTY-554).
@@ -1252,7 +1254,8 @@ places, across currencies, shared per drawer. Highlights of what the 1.2.0 image
   content. A lost passphrase and recovery code, on a drawer shared with nobody, is unrecoverable
   by design.
 
-[Unreleased]: https://github.com/WawRepo/petty/compare/v1.5.64...HEAD
+[Unreleased]: https://github.com/WawRepo/petty/compare/v1.5.65...HEAD
+[1.5.65]: https://github.com/WawRepo/petty/releases/tag/v1.5.65
 [1.5.64]: https://github.com/WawRepo/petty/releases/tag/v1.5.64
 [1.5.63]: https://github.com/WawRepo/petty/releases/tag/v1.5.63
 [1.5.62]: https://github.com/WawRepo/petty/releases/tag/v1.5.62
